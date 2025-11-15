@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.DS_Store
+*.ipynb_checkpoints
+
+# Virtual Environment
+venv/
+env/
+.venv/
+bin/
+lib/
+include/
+local/
+.env
+
+# Django-specific
+*.log
+*.pot
+*.mo
+*.sqlite3
+staticfiles/
+static_root/
+media/
+media_root/
